@@ -1,0 +1,1 @@
+Repository contains my solutions to various exercises from AGH Imperative Programming course, all in written C.
